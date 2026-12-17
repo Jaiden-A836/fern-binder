@@ -1,0 +1,84 @@
+{
+  "launchyard_version": "0.1.0",
+  "pack": "default",
+  "pack_version": "0.1.0",
+  "spec": {
+    "title": "Fern Binder",
+    "slug": "fern-binder",
+    "genre": "workflow",
+    "seed": 967346892,
+    "os_target": "linux",
+    "edition": "rust-web",
+    "language": "rust",
+    "components": {
+      "domain": {
+        "slot": "domain",
+        "id": "note_vault",
+        "name": "Note Vault",
+        "desc": "Tagged quick-capture notes"
+      },
+      "query": {
+        "slot": "query",
+        "id": "fuzzy_search",
+        "name": "Substring Search",
+        "desc": "Case-insensitive keyword lookup"
+      },
+      "storage": {
+        "slot": "storage",
+        "id": "tsv_store",
+        "name": "Tab-Separated Store",
+        "desc": "Compact spreadsheet-friendly local file",
+        "extra": {
+          "file": "items.tsv"
+        }
+      },
+      "style": {
+        "slot": "style",
+        "id": "soft",
+        "name": "Soft Cards",
+        "desc": "Rounded cards with generous spacing",
+        "extra": {
+          "font": "system-ui, -apple-system, \"Segoe UI\", sans-serif",
+          "pad": "16px",
+          "radius": "14px",
+          "weight": "600"
+        }
+      },
+      "theme": {
+        "slot": "theme",
+        "id": "paper_warm",
+        "name": "Paper Warm",
+        "desc": "Amber on warm paper",
+        "extra": {
+          "accent": "#B45309",
+          "bg": "#FFFBEB",
+          "danger": "#B91C1C",
+          "text": "#3B2F1E"
+        }
+      }
+    },
+    "params": {
+      "hue_shift": 8,
+      "list_limit": 42,
+      "tag_max": 17,
+      "title_max": 66,
+      "tone_shift": -3
+    },
+    "description": "Fern Binder is a workflow helper built in Rust that keeps a list of Note Vault in a Tab-Separated Store file and finds them with Substring Search. It opens in a browser window, also works from the terminal, has no dependencies and is covered by tests."
+  },
+  "fingerprint": "d319d15a6052a0b6b1e4e5e285eccc7a5a1c4e2be9573e7ff22f23a1fb59ece2",
+  "files": [
+    "Cargo.toml",
+    "src/lib.rs",
+    "src/main.rs",
+    "tests/cli.rs",
+    "README.md",
+    ".gitignore",
+    "src/gui.rs",
+    "src/app.rs",
+    "assets/index.html",
+    "tests/gui.rs",
+    ".github/workflows/ci.yml"
+  ],
+  "throwaway": false
+}
